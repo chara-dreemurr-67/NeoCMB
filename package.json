@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@xdevplatform/xdk": "^0.5.0",
+    "grammy": "^1.43.0",
+    "node-schedule": "^2.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "@types/node-schedule": "^2.1.8"
+  }
+}
